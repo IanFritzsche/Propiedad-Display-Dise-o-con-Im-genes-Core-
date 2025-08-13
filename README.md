@@ -1,0 +1,1 @@
+# Propiedad-Display-Dise-o-con-Im-genes-Core-
